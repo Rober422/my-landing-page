@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Martial Arts Dojo</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+</head>
+<body>
+  <section>
+    <input type="checkbox" id="check">
+    <header>
+      <div class="logo">
+        <h2><a href="#">Dojo</a></h2>
+      </div>
+      <div class="navigation">
+        <a href="#" data-target="home">Home</a>
+        <a href="#" data-target="about">About</a>
+        <a href="#" data-target="programs">Programs</a>
+        <a href="#" data-target="instructor">Instructor</a>
+        <a href="#" data-target="contact">Contact</a>
+      </div>
+      <label for="check">
+        <i class="fa-solid fa-bars"></i>
+        <i class="fa-solid fa-circle-xmark"></i>
+      </label>
+    </header>
+
+    <!-- Home Section -->
+    <div id="home" class="content active">
+      <div class="info">
+        <h2>Master the Art of <br><span>Martial Discipline</span></h2>
+        <p>Train your mind and body under professional guidance. Build strength, confidence, and focus — one punch at a time.</p>
+        <a href="#" class="info-btn" data-target="programs">View Programs</a>
+      </div>
+    </div>
+
+    <!-- About Section -->
+    <div id="about" class="content">
+      <div class="info">
+        <h2>About Our Dojo</h2>
+        <p>We are dedicated to spreading the true spirit of martial arts — discipline, respect, and excellence. Our training is for all ages and skill levels.</p>
+        <a href="#" class="info-btn" data-target="home">Back Home</a>
+      </div>
+    </div>
+
+    <!-- Programs Section -->
+    <div id="programs" class="content">
+      <div class="info">
+        <h2>Our Programs</h2>
+        <p>We offer Karate, Taekwondo, Kickboxing, and Self-defense classes for kids, teens, and adults. Build skill, confidence, and resilience.</p>
+        <a href="#" class="info-btn" data-target="contact">Join Now</a>
+      </div>
+    </div>
+
+    <!-- Instructor Section -->
+    <div id="instructor" class="content">
+      <div class="info">
+        <h2>Meet the Instructor</h2>
+        <p>Our chief instructor, Austine Ogutu, has over 10 years of experience training world-class martial artists and instilling discipline in learners worldwide.</p>
+        <a href="#" class="info-btn" data-target="home">Back Home</a>
+      </div>
+    </div>
+
+    <!-- Contact Section -->
+    <div id="contact" class="content">
+      <div class="info">
+        <h2>Contact Us</h2>
+        <form id="contact-form" action="https://formspree.io/f/mzzkkyvk" method="POST">
+          <input type="text" name="name" placeholder="Your Name" required>
+          <input type="email" name="email" placeholder="Your Email" required>
+          <textarea name="message" placeholder="Your Message" required></textarea>
+          <button type="submit">Send Message</button>
+        </form><br>
+        <div class="form-message" id="form-message">Thank you for contacting us!</div>
+        <a href="#" class="info-btn" data-target="home">Back Home</a>
+      </div>
+    </div>
+
+    <div class="media-icons">
+      <a href="#"><i class="fa-brands fa-facebook"></i></a>
+      <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+    </div>
+  </section>
+
+  <script src="main.js"></script>
+</body>
+</html>
